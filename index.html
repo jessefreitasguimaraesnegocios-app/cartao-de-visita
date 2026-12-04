@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Jesse Freitas Guimarães builds websites, landing pages, apps, and custom software. Tell me about your project and request a quote.">
+<meta name="theme-color" content="#f5ead7">
+<title>Jesse Freitas | Websites, apps, and custom software</title>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="shell bar">
+  <a class="brand" href="#inicio"><span>Jesse Freitas<small>Digital development</small></span></a>
+  <nav aria-label="Main navigation"><a href="#servicos">Services</a><a href="#demonstracao">Demo</a><a href="#processo">How I work</a></nav>
+  <div class="header-actions">
+    <div class="language" role="group" aria-label="Language">
+      <button type="button" lang="pt-BR" data-language="pt-BR" aria-label="Português" aria-pressed="false">PT</button>
+      <button type="button" lang="en" data-language="en" aria-label="English" aria-pressed="true">EN</button>
+    </div>
+    <a class="button outline" href="#orcamento">Request a quote <span aria-hidden="true">↗</span></a>
+  </div>
+</header>
+<main id="inicio">
+<section class="shell hero" aria-labelledby="titulo">
+  <div class="intro">
+    <p class="eyebrow">Websites, apps, and custom software</p>
+    <h1 id="titulo">Bring your idea<br><em>to life.</em></h1>
+    <p>I build websites, apps, and software that showcase your business, serve your customers, and simplify your operations.</p>
+    <div class="actions"><a class="button primary" href="#orcamento">Tell me about your project <span aria-hidden="true">↗</span></a><a class="plain" href="#servicos">Explore services <span aria-hidden="true">↓</span></a></div>
+  </div>
+  <figure class="cover"><img src="capa-jornal.jpg" width="1536" height="1024" fetchpriority="high" alt="Jesse Freitas newspaper cover in Portuguese, with illustrations of a website, an app, and a dashboard."></figure>
+</section>
+<section class="shell demo-section" id="demonstracao" aria-labelledby="demo-title">
+  <div><h2 id="demo-title">See how your idea could take shape</h2><p>Explore three example interfaces and see how each serves a different purpose.</p></div>
+  <div class="studio" aria-label="Interactive demo">
+    <div class="studio-top"><span class="dots" aria-hidden="true">● ● ●</span><span>Interactive preview</span><span>✦</span></div>
+    <div class="switch" aria-label="Demo type"><button type="button" data-demo="site" aria-pressed="true">Website</button><button type="button" data-demo="app" aria-pressed="false">App</button><button type="button" data-demo="sistema" aria-pressed="false">Dashboard</button></div>
+    <div class="stage" id="stage" data-view="site" aria-hidden="true">
+      <div class="mock"><div class="mock-bar"><b id="mock-brand">flora.</b><i></i><i></i></div><div class="mock-content"><div><strong id="mock-title">A new way<br>to bloom.</strong><div class="line"></div><div class="line short"></div></div><div class="art"><span></span><span></span><span></span></div></div><div class="mini"><i></i><i></i><i></i></div></div>
+    </div>
+    <p class="studio-caption" id="caption" aria-live="polite">A website to showcase your brand.</p>
+  </div>
+</section>
+<section class="services" id="servicos"><div class="shell">
+  <h2>What I can build<br>for your business</h2>
+  <div class="cards">
+    <article><span class="icon" aria-hidden="true">▤</span><h3>Websites and landing pages</h3><p>Showcase your services and make it easy for customers to buy or request a quote.</p><a href="#orcamento" data-service="site">I need a website <span aria-hidden="true">↗</span></a></article>
+    <article><span class="icon" aria-hidden="true">▯</span><h3>Mobile apps</h3><p>Bring your service to Android and iOS with an app designed for everyday use.</p><a href="#orcamento" data-service="app">I need an app <span aria-hidden="true">↗</span></a></article>
+    <article><span class="icon" aria-hidden="true">▦</span><h3>Custom software and SaaS</h3><p>Organize your data, track key metrics, and automate routine work with software built for your business.</p><a href="#orcamento" data-service="sistema">I need custom software <span aria-hidden="true">↗</span></a></article>
+  </div>
+</div></section>
+<section class="shell process" id="processo">
+  <h2>From first chat<br>to launch.</h2>
+  <ol><li><div><h3>I learn about your goals</h3><p>Tell me what you need, who will use it, and what you want to achieve.</p></div></li><li><div><h3>We define the project</h3><p>We agree on features, milestones, and timing before work begins.</p></div></li><li><div><h3>I build it and review it with you</h3><p>Follow the progress, test the product, and request changes within the agreed scope.</p></div></li></ol>
+</section>
+<section class="contact" id="orcamento"><div class="shell contact-grid">
+  <div><h2>Let’s talk about<br>your project.</h2><p>Tell me what you’d like to launch so we can discuss your goals and put together a quote.</p><a href="https://wa.me/5531985125108">WhatsApp (31) 98512-5108</a><a href="mailto:jessefreitasguimaraes.cakto@gmail.com">I’d rather send an email ↗</a></div>
+  <form id="quote"><label>Your name<input name="nome" autocomplete="name" maxlength="90" required placeholder="What should I call you?"></label><label>What do you need?<select name="servico" required><option value="">Choose a service</option><option value="site">Website or landing page</option><option value="app">Mobile app</option><option value="sistema">Web software or SaaS</option><option value="indefinido">I’m still deciding</option></select></label><label>Tell me about your idea<textarea name="ideia" required rows="4" maxlength="1200" placeholder="What would you like to build or improve?"></textarea></label><button class="button primary" type="submit">Continue on WhatsApp <span aria-hidden="true">↗</span></button><small>You can review your message on WhatsApp before sending it.</small><noscript><p>Use the direct WhatsApp link to talk to Jesse.</p></noscript></form>
+</div></section>
+</main>
+<footer class="shell bar"><a class="brand" href="#inicio"><span class="mark" aria-hidden="true">jf.</span><span>Jesse Freitas Guimarães</span></a><a href="#inicio">Back to top ↑</a></footer>
+</body>
+</html>
